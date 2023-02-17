@@ -2,7 +2,7 @@ Welcome to the Go Pound Minecraft wiki! Here's a nice place where we can keep tr
 
 # Season 5: TBD
 
-We dove into our fifth season, using Go Pound Soul Sand [1.2.0+1.19.2](https://github.com/go-pound/go-pound-soul-sand/releases/tag/v1.2.0%2B1.19.2), on Feb 16, 2023!
+We dove into our [[fifth season|Season 5]], using [Go Pound Soul Sand 1.2.0](https://github.com/go-pound/go-pound-soul-sand/releases/tag/v1.2.0%2B1.19.2), on Feb 16, 2023!
 
 # Season 4: Ultimate Survival World
 
