@@ -5,3 +5,4 @@ Go Pound Minecraft's fifth season kicked off on February 16, 2023, with a brand 
 | Description | X | Y | Z |
 |-------------|---|---|---|
 | Starter village (northeast of spawn) | -250 | 65 | 250 |
+| Ethan and Ross's Ore Hole | 64 | -1 | 86 |
