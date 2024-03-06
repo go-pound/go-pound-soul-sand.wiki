@@ -1,8 +1,12 @@
 Welcome to the Go Pound Minecraft wiki! Here's a nice place where we can keep track of our multiplayer worlds.
 
-# Season 5: TBD
+# Season 6: Tiny World
 
-We dove into our [[fifth season|Season 5]], using [Go Pound Soul Sand 1.2.0](https://github.com/go-pound/go-pound-soul-sand/releases/tag/v1.2.0%2B1.19.2), on Feb 16, 2023!
+After a year of modded Minecraft, we returned to a vanilla server with a tiny world border radius on Minecraft 1.20.4, on Feb 1, 2024.
+
+# Season 5: Go Pound Soul Sand 1.0
+
+We dove into our [[fifth season|Season 5]], using [Go Pound Soul Sand 1.2.0](https://github.com/go-pound/go-pound-soul-sand/releases/tag/v1.2.0%2B1.19.2) on Minecraft 1.19.2, on Feb 16, 2023!
 
 # Season 4: Ultimate Survival World
 
